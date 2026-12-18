@@ -1,27 +1,6 @@
 {
   "items": [
     {
-      "id": "keyurl_1788878892505_a3jt5",
-      "name": "LLM Free",
-      "url": "https://llmfree.work/register?aff=3UEKUH2RABYX",
-      "status": "active",
-      "score": 80,
-      "tags": [
-        "0.08倍率国模"
-      ],
-      "note": "价格：0.08国模，甚至有kimi-k3和glm-5.3\n          0.09grok heavy\n速度：85\n稳定性：75\n推荐是因为站长是我的好朋友（怎么这么可爱这个站长），还有kimi-k3的效果是我见过中转站里最好的，站长还送了我一些token，所以放这里推荐（",
-      "markedFields": [],
-      "health": {
-        "state": "unknown",
-        "checkedAt": null,
-        "latencyMs": null,
-        "statusCode": null,
-        "message": "尚未检测"
-      },
-      "createdAt": 1788878892505,
-      "updatedAt": 1790487364606
-    },
-    {
       "id": "keyurl_1788879025849_x172y",
       "name": "注意事项！！！！",
       "url": "",
@@ -38,8 +17,8 @@
         "message": "尚未检测"
       },
       "createdAt": 1788879025849,
-      "updatedAt": 1790487364606
+      "updatedAt": 1797593430736
     }
   ],
-  "updatedAt": 1790487364606
+  "updatedAt": 1797593430736
 }

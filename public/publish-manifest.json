@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "kind": "blog-publish-manifest",
-  "updatedAt": "2026-10-05T22:41:04",
-  "fingerprint": "91eee188e053d2b38219fee0a9492278c2fdc9aefc525890f63756967391a994",
+  "updatedAt": "2026-12-18T19:30:35",
+  "fingerprint": "a8ee1003c846aeb65ee36e933a4fa239e2587315c81e0a9f99c980ddeefd9f9c",
   "entryCount": 368,
   "syncFiles": 71,
   "syncDirs": [
